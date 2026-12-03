@@ -1,0 +1,11 @@
+use resource_modifier::CollectsResources;
+use serde_json::Value;
+
+/// Shapes a collection of resources.
+pub struct {{ class }};
+
+impl CollectsResources for {{ class }} {
+    fn to_array(&self, resources: Vec<Value>) -> Vec<Value> {
+        resources
+    }
+}

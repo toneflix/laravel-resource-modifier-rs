@@ -1,0 +1,12 @@
+use resource_modifier::JsonResource;
+use serde::Serialize;
+use serde_json::Value;
+
+/// Transforms the wrapped value into its JSON shape.
+pub struct {{ class }}<T>(pub T);
+
+impl<T: Serialize> JsonResource for {{ class }}<T> {
+    fn to_array(&self) -> Value {
+        serde_json::to_value(&self.0).unwrap_or_default()
+    }
+}
