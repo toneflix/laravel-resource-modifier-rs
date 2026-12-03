@@ -6,6 +6,7 @@ rust-version = "1.99"
 description = "A Laravel Rust package to customize the data, meta and links of your API resource responses."
 license = "MIT"
 repository = "https://github.com/toneflix/laravel-resource-modifier-rs"
+readme = "README.md"
 keywords = ["laravel", "api", "resource", "pagination", "json"]
 categories = ["web-programming"]
 include = ["src/**", "stubs/**", "Cargo.toml", "README.md", "LICENSE.md"]
