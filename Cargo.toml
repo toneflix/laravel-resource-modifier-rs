@@ -15,10 +15,10 @@ include = ["src/**", "stubs/**", "Cargo.toml", "README.md", "LICENSE.md"]
 name = "resource_modifier"
 
 [dependencies]
-laravel-rust = { version = "0.1.6", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
 
 [dev-dependencies]
-laravel-rust = { version = "0.1.6", default-features = false }
+laravel-rust = { version = "0.2.0", default-features = false }
 tempfile = "3"
