@@ -1,6 +1,6 @@
 [package]
 name = "laravel-resource-modifier"
-version = "1.0.0"
+version = "2.0.0"
 edition = "2024"
 rust-version = "1.99"
 description = "A Laravel Rust package to customize the data, meta and links of your API resource responses."
